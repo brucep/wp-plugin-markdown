@@ -3,7 +3,7 @@
  * Plugin Name: BP Markdown
  * Description: Adds support for Markdown and SmartyPants.
  * Author: Bruce Phillips
- * Requires PHP: 7.0.
+ * Requires PHP: 8.3.
  */
 use Michelf\Markdown;
 use Michelf\SmartyPantsTypographer;
